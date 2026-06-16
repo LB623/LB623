@@ -1,9 +1,9 @@
 # x
 
-### AI Engineer | LLM Agent | RAG | LangChain / LangGraph | Data & Automation
+### AI Agent | RAG | LangChain / LangGraph | Python Automation
 
 ![Profile Views](https://komarev.com/ghpvc/?username=LB623&style=flat-square&color=0e75b6)
-![Focus](https://img.shields.io/badge/Focus-LLM%20Agents%20%7C%20RAG%20%7C%20AI%20Engineering-111827?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-AI%20Agents%20%7C%20RAG%20%7C%20Python-111827?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 `Python` `LangChain` `LangGraph` `RAG` `Vector Database` `LLM API` `Agent Workflow` `Data Processing`
@@ -14,9 +14,9 @@
 
 ### 关于我
 
-我关注大语言模型应用工程、智能体系统、RAG 检索增强生成和数据处理链路，目标是把 AI 能力落到可运行、可观测、可迭代的工程系统里。
+我关注 AI Agent、大语言模型应用、RAG 检索增强生成和数据处理链路，目标是把 AI 能力落到可运行、可观测、可迭代的系统里。
 
-我的工作重点不是只做 Demo，而是围绕真实任务构建稳定的 LLM 应用：从需求拆解、数据接入、检索召回、提示词编排、工具调用，到评估、调试和部署闭环。
+我的学习和实践重点不是只做 Demo，而是围绕真实任务构建稳定的 LLM 应用：从需求拆解、数据接入、检索召回、提示词编排、工具调用，到评估、调试和部署闭环。
 
 ### 技术方向
 
@@ -58,9 +58,9 @@
 
 ### About Me
 
-I work on LLM application engineering, agent systems, RAG pipelines, and data automation. My focus is turning AI capabilities into reliable engineering systems that can be observed, debugged, evaluated, and improved over time.
+I focus on AI Agents, LLM applications, RAG pipelines, and Python automation. My goal is to turn AI capabilities into reliable systems that can be observed, debugged, evaluated, and improved over time.
 
-I care about practical AI systems beyond prototypes: task decomposition, data ingestion, retrieval quality, prompt orchestration, tool use, evaluation, and deployment feedback loops.
+I care about practical AI systems beyond prototypes: task decomposition, data ingestion, retrieval quality, prompt orchestration, tool use, evaluation, and feedback loops.
 
 ### Focus Areas
 
